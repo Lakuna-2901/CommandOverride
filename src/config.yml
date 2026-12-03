@@ -1,5 +1,5 @@
 options:
-  auto-update: true
+  auto-update: false
   use-unknown-command-message: true
   unknown-command-message: '&7Sorry, I do not recognize this Command! Please type &b/help &7for Help.'
 commands:

@@ -22,7 +22,6 @@ import org.bukkit.plugin.RegisteredServiceProvider;
 import org.bukkit.plugin.java.JavaPlugin;
 
 import io.github.thebusybiscuit.cscorelib2.config.Config;
-import io.github.thebusybiscuit.cscorelib2.updater.BukkitUpdater;
 import me.clip.placeholderapi.PlaceholderAPI;
 import net.milkbowl.vault.chat.Chat;
 import net.milkbowl.vault.economy.Economy;
@@ -45,7 +44,8 @@ public class CommandOverride extends JavaPlugin {
 	@Override
 	public void onEnable() {
 		cfg = new Config(this);
-		new BukkitUpdater(this, getFile(), 83964).start();;
+		// Port: upstream auto-updater removed (it cannot parse the -lakuna version suffix
+		// and would fetch upstream builds instead of this port). Set options.auto-update is ignored now.
 		new Metrics(this);
 		
 		cooldowns = new HashMap<>();

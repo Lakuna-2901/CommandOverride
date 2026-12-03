@@ -4,7 +4,7 @@ author: mrCookieSlime
 website: http://TheBusyBiscuit.github.io/
 
 main: io.github.thebusybiscuit.commandoverride.CommandOverride
-api-version: 1.13
+api-version: 1.21
 
 softdepend: [Vault, PlaceholderAPI]
 
